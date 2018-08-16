@@ -1,9 +1,9 @@
 # Dagsorden
 
 1. Semesterteam og semesterkoordination
-a. Undervisere
-b. Vejledere
-c. Koordination
+   a. Undervisere
+   b. Vejledere
+   c. Koordination
 2. Semesterindhold
 3. Semesterprojektet
 4. Semesterplan
